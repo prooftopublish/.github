@@ -1,18 +1,23 @@
 # Proof to Publish
 
-**Practical web applications for small businesses.**
+**Custom websites and practical business tools that fit your workflow.**
 
-We build websites and tools around real business workflows: menu browsing and pickup ordering, quoting, customer intake, operational dashboards and scheduling.
+We help small businesses move from manual processes to responsive web applications: restaurant and food-truck ordering, quote calculators, customer intake, booking and scheduling, and operational dashboards.
 
-## Featured work
+[Visit our website](https://prooftopublish.com) · [Explore our portfolio](https://github.com/prooftopublish/portfolio)
 
-- [El Comal Rojo](https://github.com/prooftopublish/el-comal-rojo) — fictional food-truck ordering demonstration with a [live preview](https://el-comal-rojo.pages.dev/).
-- [Project portfolio](https://github.com/prooftopublish/portfolio) — selected case studies and a standalone technical example.
+## Start here
 
-## Delivery approach
+| Explore | What you can see |
+|---|---|
+| [El Comal Rojo](https://github.com/prooftopublish/el-comal-rojo) | Fictional food-truck ordering case study · [Live demo](https://el-comal-rojo.pages.dev/) |
+| [Selected projects](https://github.com/prooftopublish/portfolio) | Five clearly labeled demonstrations, internal projects, and anonymized client case summaries |
+| [Quote calculator](https://github.com/prooftopublish/portfolio/blob/main/quote-calculator.test.mjs) | Runnable JavaScript example with ten locally verified regression tests |
 
-Scope → version-controlled implementation → working preview → acceptance testing → documented handoff.
+## How we deliver
 
-Public examples are clearly labeled. Private client code, operational data, credentials and internal systems are not published.
+Scope the workflow → implement in version control → review an isolated preview → validate acceptance criteria → document and hand off.
 
-[prooftopublish.com](https://prooftopublish.com) · [Matt Pettijohn](https://github.com/cairnmissiongroup)
+Public examples are labeled honestly. Private client code, operational data, credentials, and internal systems remain private.
+
+[Proof to Publish](https://prooftopublish.com) · [Matt Pettijohn](https://github.com/cairnmissiongroup)
